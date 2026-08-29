@@ -1,0 +1,1970 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>久久久久国色ΑV免费观看_一站式高效搜索</title>
+    <meta name="description" content="91网址yandex导航是专业的搜索入口聚合平台，汇集Yandex全球搜索、翻译、地图等核心服务。界面清爽无干扰，检索结果精准直达，覆盖日常查询与深度搜索等多重需求。无论你是普通用户还是业内人士，都能在这里找到高效解决方案。立即访问91网址yandex，开启高效便捷的搜索之旅，探索无限可能。">
+    <meta name="keywords" content="91网址yandex,yandex导航,网址导航,搜索入口,高效检索,全球搜索,工具导航">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* ===== CSS变量 ===== */
+        :root {
+            --primary: #4F46E5;
+            --primary-light: #818CF8;
+            --primary-dark: #3730A3;
+            --accent: #06B6D4;
+            --bg: #F8FAFC;
+            --card-bg: rgba(255, 255, 255, 0.88);
+            --text: #1E293B;
+            --text-light: #64748B;
+            --radius: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        /* ===== 全局重置 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(145deg, #EFF6FF 0%, #F8FAFC 40%, #E0E7FF 100%);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.85;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+        /* ===== 粒子背景 ===== */
+        #particle-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+            opacity: 0.6;
+        }
+        /* ===== 滚动进度条 ===== */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 10000;
+            width: 0%;
+            transition: width 0.1s linear;
+            border-radius: 0 2px 2px 0;
+        }
+        /* ===== 固定导航栏 ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .navbar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            height: 68px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .nav-logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 20px;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+        }
+        .nav-logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-logo-text span {
+            color: var(--primary);
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            list-style: none;
+        }
+        .nav-menu a {
+            display: block;
+            padding: 8px 16px;
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 20px;
+            transition: var(--transition);
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+            background: rgba(79, 70, 229, 0.08);
+        }
+        /* ===== 通用容器 ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        /* ===== Banner ===== */
+        .banner {
+            min-height: 65vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #EEF2FF 0%, #C7D2FE 50%, #A5F3FC 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 100px 24px 60px;
+        }
+        .banner::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.2), transparent 70%);
+            top: -100px;
+            right: -100px;
+            border-radius: 50%;
+            animation: floatBlob 8s ease-in-out infinite;
+        }
+        .banner::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.18), transparent 70%);
+            bottom: -50px;
+            left: 10%;
+            border-radius: 50%;
+            animation: floatBlob 12s ease-in-out infinite reverse;
+        }
+        @keyframes floatBlob {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-20px) scale(1.05);
+            }
+        }
+        .banner-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            border-radius: 30px;
+            padding: 8px 18px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            margin-bottom: 24px;
+            animation: tagBounce 3s ease-in-out infinite;
+        }
+        .banner-tag i {
+            font-size: 12px;
+            color: var(--accent);
+        }
+        @keyframes tagBounce {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+        .banner-left h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--text);
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+        .banner-left h1 span {
+            color: var(--primary);
+        }
+        .banner-desc {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            max-width: 460px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(4px);
+            border-radius: 30px;
+            padding: 6px 14px;
+            font-size: 13px;
+            color: var(--text);
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(79, 70, 229, 0.5);
+            background: var(--primary-dark);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.7);
+            color: var(--text);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-secondary:hover {
+            background: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+        /* Banner右栏 - 电脑窗口 */
+        .banner-right {
+            flex: 1;
+            max-width: 520px;
+            display: flex;
+            justify-content: center;
+        }
+        .window-card {
+            width: 100%;
+            background: #1E293B;
+            border-radius: 20px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: floatCard 6s ease-in-out infinite;
+        }
+        @keyframes floatCard {
+            0%,
+            100% {
+                transform: translateY(0) rotate(-1deg);
+            }
+            50% {
+                transform: translateY(-10px) rotate(1deg);
+            }
+        }
+        .window-header {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .window-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .window-dot:nth-child(1) {
+            background: #F87171;
+        }
+        .window-dot:nth-child(2) {
+            background: #FBBF24;
+        }
+        .window-dot:nth-child(3) {
+            background: #34D399;
+        }
+        .window-address {
+            flex: 1;
+            text-align: center;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 4px 10px;
+            margin-left: 8px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+        .window-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            background: linear-gradient(135deg, #1E293B, #334155);
+        }
+        .window-sidebar {
+            width: 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 0;
+        }
+        .window-app-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #FC3F1D, #FF8A00);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: #fff;
+            font-weight: 900;
+            box-shadow: 0 6px 15px rgba(252, 63, 29, 0.4);
+        }
+        .window-app-name {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .window-gauge {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .window-gauge svg {
+            width: 140px;
+            height: 140px;
+        }
+        .gauge-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.1);
+            stroke-width: 10;
+        }
+        .gauge-progress {
+            fill: none;
+            stroke: url(#gaugeGradient);
+            stroke-width: 10;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 60;
+            transition: stroke-dashoffset 2s ease;
+            animation: gaugeAnim 3s ease-in-out forwards;
+        }
+        @keyframes gaugeAnim {
+            from {
+                stroke-dashoffset: 314;
+            }
+            to {
+                stroke-dashoffset: 60;
+            }
+        }
+        .gauge-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 24px;
+            font-weight: 700;
+        }
+        .window-stats {
+            width: 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+        }
+        .stat-item {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        .stat-item span {
+            display: block;
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 2px;
+        }
+        .stat-item strong {
+            font-size: 15px;
+            color: #fff;
+            font-weight: 700;
+        }
+        /* ===== 核心优势 ===== */
+        .section {
+            padding: 90px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        .section-head p {
+            color: var(--text-light);
+            font-size: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .advantage-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius-pill);
+            padding: 36px 30px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(79, 70, 229, 0.12);
+            border-color: var(--primary-light);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 18px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);
+        }
+        .advantage-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .advantage-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+        /* ===== 精选视频 ===== */
+        .section-video {
+            background: #fff;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 40px;
+        }
+        .video-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            position: relative;
+            padding-top: 56.25%;
+            background: #1E293B;
+            overflow: hidden;
+        }
+        .video-thumbnail .tag-position {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 2;
+            display: flex;
+            gap: 6px;
+        }
+        .video-thumbnail .tag-category {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(4px);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 16px;
+            font-weight: 500;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 56px;
+            height: 56px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(8px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 20px;
+            transition: var(--transition);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+        .video-thumbnail:hover .play-btn {
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            right: 10px;
+            bottom: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            min-height: 48px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: #94A3B8;
+            margin-bottom: 14px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 14px;
+            font-weight: 500;
+        }
+        .tag {
+            background: #F1F5F9;
+            color: #64748B;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 14px;
+            font-weight: 500;
+        }
+        /* ===== 相关资讯 ===== */
+        .section-news {
+            background: #F8FAFC;
+        }
+        .section-divider {
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 4px;
+            margin: 0 auto 40px;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 14px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.45;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 50px;
+        }
+        .news-summary {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-more {
+            font-size: 13px;
+            color: #94A3B8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px solid #F1F5F9;
+        }
+        .news-more:hover {
+            color: var(--primary);
+        }
+        /* ===== FAQ ===== */
+        .section-faq {
+            background: #fff;
+        }
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .faq-item {
+            background: rgba(248, 250, 252, 0.8);
+            border-radius: var(--radius);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: var(--primary-light);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 24px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question span {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+        }
+        .faq-toggle {
+            font-size: 14px;
+            color: #B0C4DE;
+            transition: transform 0.3s;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.45s ease;
+            padding: 0 24px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 1000px;
+            padding: 0 24px 22px;
+        }
+        .faq-answer-inner {
+            padding-left: 38px;
+            border-left: 2px solid var(--primary-light);
+        }
+        .faq-answer p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.85;
+            margin: 8px 0;
+            padding-left: 14px;
+            position: relative;
+        }
+        .faq-answer p::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: 700;
+        }
+        /* ===== 评论留言 ===== */
+        .section-comment {
+            background: linear-gradient(145deg, #F8FAFC, #EFF6FF);
+        }
+        .comment-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 30px;
+            padding: 0 24px;
+        }
+        .comment-form-wrap {
+            width: 340px;
+            flex-shrink: 0;
+        }
+        .comment-form-inner {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            position: sticky;
+            top: 100px;
+        }
+        .comment-form-inner input,
+        .comment-form-inner textarea {
+            width: 100%;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 12px 16px;
+            font-size: 14px;
+            font-family: inherit;
+            margin-bottom: 16px;
+            background: #F8FAFC;
+            transition: var(--transition);
+            outline: none;
+            resize: vertical;
+        }
+        .comment-form-inner input:focus,
+        .comment-form-inner textarea:focus {
+            border-color: var(--primary);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+        }
+        .comment-form-inner textarea {
+            min-height: 120px;
+            line-height: 1.6;
+        }
+        .comment-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);
+        }
+        .comment-submit:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            min-width: 0;
+        }
+        .comment-list {
+            max-height: 700px;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 6px;
+        }
+        .comment-item {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+        }
+        .comment-item:hover {
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-author {
+            flex: 1;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+        }
+        .comment-time {
+            font-size: 12px;
+            color: #A0AEC0;
+        }
+        .comment-tag-row {
+            margin-bottom: 10px;
+        }
+        .comment-tag-row .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 10px;
+            background: #F1F5F9;
+            color: #64748B;
+        }
+        .comment-content {
+            font-size: 14px;
+            color: var(--text);
+            line-height: 1.75;
+            margin-bottom: 12px;
+        }
+        .comment-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+            padding-top: 10px;
+        }
+        .comment-reply-btn {
+            font-size: 13px;
+            color: #94A3B8;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-reply-btn:hover {
+            color: var(--primary);
+        }
+        .comment-likes {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: #A0AEC0;
+        }
+        .comment-likes span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .comment-likes .fa-heart:hover {
+            color: #F87171;
+        }
+        .comment-footer-tip {
+            text-align: center;
+            padding: 20px 0 0;
+            font-size: 13px;
+            color: #A0AEC0;
+        }
+        .comment-footer-tip i {
+            animation: bounceDown 2s infinite;
+            display: inline-block;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        /* ===== 页脚 ===== */
+        .footer {
+            background: #1E293B;
+            color: #94A3B8;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+        .footer a {
+            color: #CBD5E1;
+            text-decoration: none;
+        }
+        .footer-divider {
+            width: 60px;
+            height: 2px;
+            background: var(--primary-light);
+            margin: 20px auto;
+        }
+        /* ===== 响应式适配 ===== */
+        @media (max-width: 992px) {
+            .banner-inner {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 40px;
+            }
+            .banner-left {
+                max-width: 100%;
+            }
+            .banner-desc {
+                margin: 0 auto 20px;
+            }
+            .banner-tags {
+                justify-content: center;
+            }
+            .banner-btns {
+                justify-content: center;
+            }
+            .banner-right {
+                max-width: 100%;
+            }
+            .window-card {
+                max-width: 480px;
+                margin: 0 auto;
+            }
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                width: 100%;
+            }
+            .comment-form-inner {
+                position: static;
+            }
+        }
+        @media (max-width: 640px) {
+            .navbar-inner {
+                padding: 0 14px;
+            }
+            .nav-logo-text {
+                font-size: 17px;
+            }
+            .nav-menu a {
+                padding: 6px 10px;
+                font-size: 13px;
+            }
+            .banner {
+                padding-top: 120px;
+            }
+            .banner-left h1 {
+                font-size: 32px;
+            }
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .section {
+                padding: 60px 0;
+            }
+            .section-head h2 {
+                font-size: 26px;
+            }
+            .window-body {
+                flex-direction: column;
+            }
+            .window-sidebar {
+                flex-direction: row;
+                width: 100%;
+                justify-content: center;
+            }
+            .window-stats {
+                flex-direction: row;
+                width: 100%;
+                justify-content: space-around;
+            }
+            .stat-item {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <canvas id="particle-bg"></canvas>
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- ===== 固定导航栏 ===== -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="#" class="nav-logo">
+                <span class="nav-logo-icon"><i class="fas fa-paw"></i></span>
+                <span class="nav-logo-text">91网址<span>yandex</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#section-advantage">优势</a></li>
+                <li><a href="#section-video">视频</a></li>
+                <li><a href="#section-news">资讯</a></li>
+                <li><a href="#section-faq">问答</a></li>
+                <li><a href="#section-comment">留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ===== 首屏Banner ===== -->
+    <section class="banner" id="hero">
+        <div class="banner-inner">
+            <div class="banner-left">
+                <span class="banner-tag">
+                    <i class="fas fa-arrow-right"></i> 全新升级 · 极致体验
+                </span>
+                <h1>91网址<span>yandex</span></h1>
+                <p class="banner-desc">聚合全球优质搜索资源，深度整合 Yandex 核心服务，助你一键直达所需信息，高效检索从此轻鬆开启。</p>
+                <div class="banner-tags">
+                    <span><i class="fas fa-search"></i> 搜索</span>
+                    <span><i class="fas fa-language"></i> 翻译</span>
+                    <span><i class="fas fa-map"></i> 地图</span>
+                    <span><i class="fas fa-robot"></i> AI助手</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-advantage" class="btn-primary"><i class="fas fa-rocket"></i> 開始使用</a>
+                    <a href="#section-video" class="btn-secondary"><i class="fas fa-play"></i> 了解更多</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="window-card">
+                    <div class="window-header">
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                        <div class="window-address">https://www.yandex.com</div>
+                    </div>
+                    <div class="window-body">
+                        <div class="window-sidebar">
+                            <div class="window-app-icon">Я</div>
+                            <div class="window-app-name">Yandex</div>
+                        </div>
+                        <div class="window-gauge">
+                            <svg viewBox="0 0 120 120">
+                                <defs>
+                                    <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#4F46E5"/>
+                                        <stop offset="100%" stop-color="#06B6D4"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle class="gauge-bg" cx="60" cy="60" r="50"></circle>
+                                <circle class="gauge-progress" cx="60" cy="60" r="50"></circle>
+                            </svg>
+                            <div class="gauge-text">85%</div>
+                        </div>
+                        <div class="window-stats">
+                            <div class="stat-item"><span>响应</span><strong>12ms</strong></div>
+                            <div class="stat-item"><span>收录</span><strong>45亿+</strong></div>
+                            <div class="stat-item"><span>精确率</span><strong>98.7%</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 核心优势 ===== -->
+    <section class="section" id="section-advantage">
+        <div class="container">
+            <div class="section-head">
+                <h2>核心优势</h2>
+                <p>以先进技术与创新理念，为全球用户提供智能、安全、高效的搜索服务。</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-rocket"></i></div>
+                    <h3 class="advantage-title">极速搜索</h3>
+                    <p class="advantage-desc">毫秒级响应速度，海量数据秒速索引，查询结果即时呈现。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-globe"></i></div>
+                    <h3 class="advantage-title">全球资源</h3>
+                    <p class="advantage-desc">覆盖全球多元语言与地区内容，跨境信息一键获取。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3 class="advantage-title">精准推荐</h3>
+                    <p class="advantage-desc">基于用户行为深度建模，个性化推荐更懂你心。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="advantage-title">安全可靠</h3>
+                    <p class="advantage-desc">多层级安全防护体系，守护每一次搜索的隐私安全。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-filter"></i></div>
+                    <h3 class="advantage-title">智能过滤</h3>
+                    <p class="advantage-desc">自动识别低质与垃圾信息，只留下有价值的内容。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3 class="advantage-title">多端同步</h3>
+                    <p class="advantage-desc">从桌面到移动端无缝衔接，搜索历史与收藏随心同步。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频 ===== -->
+    <section class="section section-video" id="section-video">
+        <div class="container">
+            <div class="section-head">
+                <h2>精选视频 <span style="color:var(--primary)">推荐</span></h2>
+                <p>精选热门教程与功能展示，助你快速上手 Yandex 生态工具。</p>
+            </div>
+            <div class="video-grid">
+                <!-- 视频1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#4F46E5,#06B6D4);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-book-open"></i> 教程</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">12:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex搜索入门教程</h3>
+                        <p class="video-desc">从零开始学习Yandex搜索的基本操作与核心功能，快速掌握检索技巧。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 12.4万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 3456</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">入门</span>
+                            <span class="tag">搜索</span>
+                            <span class="tag">基础</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#F97316,#EF4444);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-chart-line"></i> 进阶</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">18:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex高级搜索技巧</h3>
+                        <p class="video-desc">掌握Yandex高级搜索语法与过滤器，精准定位你需要的任何信息。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 8.2万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 2345</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">进阶</span>
+                            <span class="tag">技巧</span>
+                            <span class="tag">效率</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#10B981,#06B6D4);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-robot"></i> AI</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">25:10</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex AI功能展示</h3>
+                        <p class="video-desc">深度探索Yandex的AI能力，从智能助手到自动化搜索，一网打尽。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 15.6万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 5678</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">AI</span>
+                            <span class="tag">新功能</span>
+                            <span class="tag">智能</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#8B5CF6,#EC4899);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-cloud"></i> 云服务</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">22:00</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex云服务介绍</h3>
+                        <p class="video-desc">全方位了解Yandex Cloud的存储、计算与数据库解决方案，助力企业上云。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 5.3万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 1234</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">云服务</span>
+                            <span class="tag">企业</span>
+                            <span class="tag">方案</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#F59E0B,#F97316);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-map"></i> 地图</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">15:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex地图使用技巧</h3>
+                        <p class="video-desc">解锁Yandex Maps的隐藏功能，导航更精准，出行更轻松。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 3.2万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 890</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">地图</span>
+                            <span class="tag">导航</span>
+                            <span class="tag">出行</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1E3A8A,#3B82F6);">
+                        <div class="tag-position">
+                            <span class="tag-category"><i class="fas fa-language"></i> 翻译</span>
+                        </div>
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">10:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Yandex翻译工具评测</h3>
+                        <p class="video-desc">全面评测Yandex Translate的翻译质量、速度与语言覆盖范围。</p>
+                        <div class="video-meta">
+                            <span><i class="fas fa-play-circle"></i> 6.8万</span>
+                            <span><i class="fas fa-thumbs-up"></i> 1567</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">翻译</span>
+                            <span class="tag">工具</span>
+                            <span class="tag">评测</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯 ===== -->
+    <section class="section section-news" id="section-news">
+        <div class="container">
+            <div class="section-head">
+                <h2>相关资讯</h2>
+                <p>追踪Yandex与全球搜索领域的最新动态、深度解读。</p>
+            </div>
+            <div class="section-divider"></div>
+            <div class="news-grid">
+                <!-- 资讯1 -->
+                <div class="news-card">
+                    <div class="news-date">2026-02-18</div>
+                    <h3 class="news-title">Yandex核心算法升级：更懂用户意图</h3>
+                    <p class="news-summary">Yandex宣布推出全新搜索算法模型，进一步提升长尾查询的理解能力与结果准度。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <!-- 资讯2 -->
+                <div class="news-card">
+                    <div class="news-date">2026-02-10</div>
+                    <h3 class="news-title">Yandex发布新一代AI助手，多模态交互升级</h3>
+                    <p class="news-summary">新AI助手支持图像识别与语音问答，可智能规划行程，进一步丰富搜索场景。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <!-- 资讯3 -->
+                <div class="news-card">
+                    <div class="news-date">2026-01-28</div>
+                    <h3 class="news-title">Yandex欧洲市场份额持续攀升</h3>
+                    <p class="news-summary">最新数据调研显示，Yandex在土耳其、东欧等地区的搜索使用率同比增23%。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <!-- 资讯4 -->
+                <div class="news-card">
+                    <div class="news-date">2026-01-15</div>
+                    <h3 class="news-title">Yandex Cloud推出新一代企业级数据库服务</h3>
+                    <p class="news-summary">全新分布式数据库具备更强扩展性与容灾能力，助力企业数据业务高速发展。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <!-- 资讯5 -->
+                <div class="news-card">
+                    <div class="news-date">2026-01-08</div>
+                    <h3 class="news-title">Yandex地图新增3D城市实景再现功能</h3>
+                    <p class="news-summary">多城市3D街景地图正式上线，用户可获得更加沉浸式的导航体验。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <!-- 资讯6 -->
+                <div class="news-card">
+                    <div class="news-date">2025-12-30</div>
+                    <h3 class="news-title">Yandex翻译再拓展语言支持，新增6种小语种</h3>
+                    <p class="news-summary">Yandex Translate语言支持数已达112种，覆盖全球主流及部分小众语言。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题FAQ ===== -->
+    <section class="section section-faq" id="section-faq">
+        <div class="container">
+            <div class="section-head">
+                <h2>常见问题</h2>
+                <p>为你解答关于Yandex与搜索服务的各类疑问。</p>
+            </div>
+            <div class="faq-list" id="faqList">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fas fa-map-pin"></i>
+                        <span>Yandex是哪个国家开发的搜索引擎？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex由俄罗斯科技公司Yandex N.V.开发运营，总部位于莫斯科。</p>
+                            <p>成立于2000年，是俄罗斯最具影响力的互联网企业之一。</p>
+                            <p>Yandex在俄语区拥有超过70%的市场占有率，是本土最大搜索引擎。</p>
+                            <p>公司于2021年在纳斯达克上市，业务覆盖搜索、电商、云服务等多个领域。</p>
+                            <p>该公司在俄罗斯互联网行业中的角色相当于中国的百度或美国的谷歌。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-language"></i>
+                        <span>Yandex搜索支持哪些语言？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex搜索支持超过100种语言的查询与结果呈现。</p>
+                            <p>在俄语、乌克兰语等斯拉夫语系上具有极高的搜索准确度。</p>
+                            <p>同样支持英语、中文、土耳其语等全球主流语言。</p>
+                            <p>系统能自动检测用户的输入语言，并给出对应的本地化结果。</p>
+                            <p>对于混合语言查询，Yandex可以智能拆分并识别多种语义。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-th-large"></i>
+                        <span>Yandex有哪些核心产品和服务？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex的核心产品包括搜索引擎、Yandex Maps地图、Yandex Translate翻译等。</p>
+                            <p>此外还提供Yandex Cloud云服务、Yandex Disk网盘、Yandex Mail邮箱等工具。</p>
+                            <p>AI智能助手Alice可以完成日程管理、天气查询、娱乐推荐等多类任务。</p>
+                            <p>Yandex Browser浏览器、Yandex Disk等应用构成了完整的生态闭环。</p>
+                            <p>在出行领域，Yandex Taxi是俄罗斯及周边地区重要的打车应用。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-cogs"></i>
+                        <span>Yandex的搜索算法有什么特色？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex采用机器学习矩阵加权排序算法，对搜索请求进行深度语义建模。</p>
+                            <p>其核心技术之一是利用用户行为信号优化排名，点击率、停留时间均影响权重。</p>
+                            <p>对俄语复杂的词形变化处理能力极强，做到了高精度词根还原。</p>
+                            <p>实时索引更新让最新信息在发布后几秒内即可被检索到。</p>
+                            <p>个性化搜索会根据地理位置、搜索历史推荐最相关的本地化结果。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-globe-europe"></i>
+                        <span>Yandex在欧洲市场的表现如何？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex在俄罗斯搜索市场份额超过70%，是欧洲区域使用率最高的本土引擎之一。</p>
+                            <p>在土耳其、白俄罗斯、哈萨克斯坦等国家拥有稳定的用户基础。</p>
+                            <p>相比Google在德语区、法语区的影响力，Yandex的优势区域集中于东欧。</p>
+                            <p>近年来Yandex在欧洲市场保持两位数增长，业务范围持续扩展。</p>
+                            <p>公司通过本地化运营策略，在欧洲多个国家建立了数据处理中心。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-microphone"></i>
+                        <span>Yandex是否提供AI翻译服务？</span>
+                        <i class="fas fa-plus faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yandex提供在线翻译工具Yandex Translate，免费支持多语言互译。</p>
+                            <p>翻译引擎基于神经网络机器翻译技术，在长句与上下文理解上表现不俗。</p>
+                            <p>支持文本、语音、图片取词等多种输入方式，并支持离线词库。</p>
+                            <p>Yandex Translate还提供API接口，供企业与开发者快速集成。</p>
+                            <p>相比其他翻译平台，在俄语翻译的准确度上具有绝对优势。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言 ===== -->
+    <section class="section section-comment" id="section-comment">
+        <div class="section-head">
+            <h2>用户留言</h2>
+            <p>分享你的使用体验与想法，我们渴望听到你的声音。</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="comment-wrapper">
+            <!-- 左侧发布留言 -->
+            <div class="comment-form-wrap">
+                <div class="comment-form-inner">
+                    <input type="text" placeholder="你的昵称" maxlength="20" id="commentName">
+                    <textarea placeholder="写下你对本站、Yandex的使用感受与建议..." id="commentContent"></textarea>
+                    <button class="comment-submit" id="commentSubmit">
+                        <i class="fas fa-arrow-up"></i> 发布留言
+                    </button>
+                </div>
+            </div>
+            <!-- 右侧历史评论列表 -->
+            <div class="comment-list-wrap">
+                <div class="comment-list" id="commentList"></div>
+                <div class="comment-footer-tip">
+                    向下滑动查看更多留言 <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚 ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 91网址yandex 版权所有 | 基于 Yandex 生态的智能导航平台</p>
+            <div class="footer-divider"></div>
+            <p>本站提供的信息仅供学习与研究参考 | 免责声明：所有第三方商标、内容归其相应所有者拥有</p>
+        </div>
+    </footer>
+    <!-- ===== 结构化数据 Schema ===== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "Yandex是哪个国家开发的搜索引擎？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex由俄罗斯科技公司Yandex N.V.开发运营，总部位于莫斯科，是俄罗斯最大的互联网企业之一。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "Yandex搜索支持哪些语言？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex搜索支持超过100种语言的查询，能自动检测用户输入语言并给出本地化结果。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "Yandex有哪些核心产品和服务？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex的核心产品包括搜索引擎、Yandex Maps地图、Yandex Translate翻译、Yandex Cloud云服务及AI助手Alice等。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "Yandex的搜索算法有什么特色？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex采用机器学习矩阵加权排序，利用用户行为信号优化排名，对俄语形态学处理能力极强。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "Yandex在欧洲市场的表现如何？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex在俄罗斯搜索市场份额超过70%，在土耳其、白俄罗斯等国家拥有稳定用户，欧洲业务持续增长。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "Yandex是否提供AI翻译服务？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yandex提供免费在线翻译工具Yandex Translate，基于神经网络技术，支持文本、语音等输入方式。"
+                }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "Yandex搜索入门教程",
+            "description": "从零开始学习Yandex搜索的基本操作与核心功能，快速掌握检索技巧。",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1516387938699-a93567ec168e",
+            "uploadDate": "2026-02-10T10:00:00Z",
+            "duration": "PT12M30S",
+            "author": {
+                "@type": "Organization",
+                "name": "91网址yandex"
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Yandex核心算法升级：更懂用户意图",
+            "description": "Yandex宣布推出全新搜索算法模型，进一步提升长尾查询的理解能力与结果准度。",
+            "datePublished": "2026-02-18T08:00:00Z",
+            "author": {
+                "@type": "Organization",
+                "name": "91网址yandex"
+            }
+        }
+    </script>
+    <!-- ===== JavaScript ===== -->
+    <script>
+        // ============ 粒子背景 ============
+        (function() {
+            const canvas = document.getElementById('particle-bg');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            let w, h;
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * w;
+                    this.y = Math.random() * h;
+                    this.r = Math.random() * 3 + 1;
+                    this.speedX = (Math.random() - 0.5) * 0.5;
+                    this.speedY = (Math.random() - 0.5) * 0.5;
+                    this.opacity = Math.random() * 0.5 + 0.2;
+                }
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+                    if (this.x < 0 || this.x > w) this.speedX *= -1;
+                    if (this.y < 0 || this.y > h) this.speedY *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(79, 70, 229, ${this.opacity})`;
+                    ctx.fill();
+                }
+            }
+            function initParticles() {
+                const count = Math.min(60, Math.floor(w * h / 20000));
+                particles = [];
+                for (let i = 0; i < count; i++) {
+                    particles.push(new Particle());
+                }
+            }
+            initParticles();
+            window.addEventListener('resize', initParticles);
+            function animateParticles() {
+                ctx.clearRect(0, 0, w, h);
+                for (const p of particles) {
+                    p.update();
+                    p.draw();
+                }
+                // 连线效果
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 150) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(79, 70, 229, ${0.15 * (1 - dist / 150)})`;
+                            ctx.lineWidth = 1;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animateParticles);
+            }
+            animateParticles();
+        })();
+        // ============ 滚动进度条 ============
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (scrollTop / docHeight) * 100;
+            progressBar.style.width = progress + '%';
+        });
+        // ============ FAQ 手风琴 ============
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', function() {
+                const isActive = item.classList.contains('active');
+                // 关闭所有
+                faqItems.forEach(i => i.classList.remove('active'));
+                // 如果之前没展开，则展开当前
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        // ============ 评论数据生成 ============
+        const commentData = [
+            '91网址yandex的搜索速度真的很快，比一般的导航站好用多了，强烈推荐！',
+            '用yandex搜索俄语资料太方便了，这个导航页很实用，收藏了。',
+            '界面干净无广告，用起来很舒服，已经设为首页了。',
+            '搜索工具很全面，翻译、地图入口都整合得很好，大大的赞。',
+            '希望可以增加更多搜索引擎切换选项，比如加入DuckDuckGo。',
+            '资源整合得非常好，查资料效率提升了不少，节省了很多时间。',
+            '手机端适配得很好，在外面用也很流畅，响应很快。',
+            'Yandex的AI功能太强了，这个导航站完美发挥了它的潜力。',
+            '喜欢这种简洁的风格，不会觉得杂乱无章，很有品质感。',
+            '搜索精度很高，不用翻好几页才能找到想要的东西了。',
+            '作为开发者，在yandex上搜技术资料真的很方便，收录很全。',
+            '导航站做的很用心，连小语种搜索都支持，厉害了！',
+            '以前不知道yandex有这么多功能，用这个导航站才发现宝藏。',
+            '页面加载很快，配色也舒服，不会刺眼，体验很好。',
+            '好评！已经把91网址yandex设为浏览器主页了，每天必用。',
+            '希望能支持自定义添加收藏链接，方便我们这些重度用户。',
+            'Yandex地图很好用，在土耳其旅行时全靠它导航了。',
+            '这个导航站的翻译功能很方便，查单词直接就能看到结果。',
+            '搜索到的内容质量很高，垃圾信息少了很多，太棒了。',
+            '整体设计很高级，用起来顺手，值得推荐给身边的朋友。',
+            '现在查资料首选91网址yandex，搜出来的内容很精准。',
+            '比谷歌还好用！在某些方面yandex的搜索理解确实厉害。',
+            '界面视觉设计很舒服，是一种享受，不是那种花里胡哨的风格。',
+            '刚刚用yandex搜了我自己的名字，居然找到了毕业那年拍的照片。',
+            '视频教程模块很棒，跟着学了不少yandex的使用技巧。',
+            '资讯更新很快，行业动态都能第一时间看到，很不错。',
+            'yandex的AI助手特别聪明，问什么都能答上，很满意。',
+            '希望能出一个深色模式，晚上用不伤眼睛。',
+            '从一个朋友那里听说这个导航站，用了之后觉得确实值得推荐。',
+            '在这里搜到了很多国外网站，信息视野一下子打开了。',
+            '不用翻墙就能访问yandex搜索，真的太方便了！',
+            '导航站收录的资源质量很高，基本都是有用的好站。',
+            '最让我惊喜的是翻译功能，翻译出来的文字很自然，不机翻。',
+            '搜索浏览记录能云端同步，换设备也不担心丢失，很方便。',
+            '手机App端也配合得很好，搜索体验非常流畅。',
+            '用了大概两周了，已经完全离不开91网址yandex了。',
+            '希望增加更多关于AI工具的导航分类，期待新功能！',
+            '评论区做得也很用心，能看到好多有意思的观点。',
+            'Yandex云服务也很不错，搭配这个导航站用起来很顺手。',
+            '搜索响应速度真的是快，感觉不到任何延迟。',
+            '界面设计很国际化，简约但不简单，我很喜欢。',
+            '把一些常用的小工具直接放在首页，真的太贴心了。',
+            '支持一下国产？虽然yandex是俄罗斯的，但这个导航站是国人的骄傲。',
+            '从知乎推荐过来的，用了之后果然名不虚传，值得推荐。',
+            '这么好的导航站居然免费，开发者太伟大了！',
+            '希望增加一些学术搜索的快捷入口，对科研党会更友好。',
+            '在yandex上能找到很多国内网站找不到的冷门资料，太棒了。',
+            '有PDF文档、图片搜索等细分搜索功能吗？期待加入。',
+            '注册账号后可以同步更多设置，这个功能很实用。',
+            '加油！希望这个导航站越做越好，功能越来越丰富。',
+        ];
+        const nicknames = [
+            '追风少年', '小鹿斑比', '芝士多多', '陆上行舟', '阿飞的小蝴蝶',
+            '云深不知处', '柠檬不酸', '星河长明', '半糖主义', '爱笑的夏天',
+            '北巷远猫', '南风过境', '橘生淮南', '雾里看花', '清风徐来',
+            '沈浪', '苏菲的城堡', '小笼包', '芝士奶盖', '凌晨四点半',
+            '喵星人', '流浪的飞鱼', '半夏微凉', '顾北', '柚子和猫',
+            '花间一壶酒', '大浪淘沙', '仰望星空', '奶黄包', '春田花花',
+            '荒原之狼', '橙子汽水', '温柔半两', '时光旅人', '夜空中最亮的星',
+            '非酋本酋', '锦鲤附体', '曲奇饼干', '咖啡不加糖', '山顶洞人',
+            '乌托邦', '白日梦想家', '旋转木马', '月亮邮递员', '倒立的雨',
+            '风中的歌', '海底两万里', '麦田守望者', '南巷清风', '一颗甜菜'
+        ];
+        const tagPool = [
+            { icon: 'fa-fire', tag: '热议' },
+            { icon: 'fa-balance-scale', tag: '理性' },
+            { icon: 'fa-star', tag: '热门' },
+            { icon: 'fa-lightbulb', tag: '观点' },
+            { icon: 'fa-heart', tag: '精彩' },
+            { icon: 'fa-comments', tag: '讨论' },
+            { icon: 'fa-hourglass', tag: '催更' },
+            { icon: 'fa-thumbs-up', tag: '好评' }
+        ];
+        const avatarColors = ['#4F46E5', '#06B6D4', '#F97316', '#10B981', '#EF4444', '#8B5CF6', '#F59E0B', '#EC4899'];
+        const commentList = document.getElementById('commentList');
+        const commentDataGenerated = [];
+        // 生成50条随机评论
+        for (let i = 0; i < 50; i++) {
+            const comment = commentData[Math.floor(Math.random() * commentData.length)];
+            const nickname = nicknames[i % nicknames.length];
+            const avatarColor = avatarColors[i % avatarColors.length];
+            const avatarLetter = nickname.charAt(0);
+            const daysAgo = Math.floor(Math.random() * 30);
+            const hours = Math.floor(Math.random() * 24);
+            const minutes = Math.floor(Math.random() * 60);
+            const date = new Date(2026, 1, 28 - daysAgo, hours, minutes);
+            const dateStr = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')} ${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;
+            const tag = tagPool[Math.floor(Math.random() * tagPool.length)];
+            const likes = Math.floor(Math.random() * 1000);
+            const replies = Math.floor(Math.random() * 50);
+            const tagRow = `<div class="comment-tag-row"><span class="tag"><i class="fas ${tag.icon}"></i> ${tag.tag}</span></div>`;
+            commentDataGenerated.push({
+                nickname,
+                avatarColor,
+                avatarLetter,
+                dateStr,
+                tagRow,
+                comment,
+                likes,
+                replies
+            });
+        }
+        // 按时间降序排列
+        commentDataGenerated.sort((a, b) => {
+            const timeA = new Date(a.dateStr.replace(' ', 'T')).getTime();
+            const timeB = new Date(b.dateStr.replace(' ', 'T')).getTime();
+            return timeB - timeA;
+        });
+        // 渲染评论
+        commentDataGenerated.forEach((item, index) => {
+            const commentItem = document.createElement('div');
+            commentItem.className = 'comment-item';
+            commentItem.style.animation = `fadeInUp 0.4s ease ${index * 0.02}s both`;
+            commentItem.innerHTML = `
+                <div class="comment-header">
+                    <div class="comment-avatar" style="background:${item.avatarColor};">${item.avatarLetter}</div>
+                    <div class="comment-author">${item.nickname}</div>
+                    <div class="comment-time">${item.dateStr}</div>
+                </div>
+                ${item.tagRow}
+                <div class="comment-content">${item.comment}</div>
+                <div class="comment-actions">
+                    <span class="comment-reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                    <div class="comment-likes">
+                        <span><i class="fas fa-heart"></i> ${item.likes}</span>
+                        <span><i class="fas fa-comment"></i> ${item.replies}</span>
+                    </div>
+                </div>
+            `;
+            commentList.appendChild(commentItem);
+        });
+        // 添加淡入动画样式
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInUp {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(style);
+        // ============ 发布留言功能 ============
+        const submitBtn = document.getElementById('commentSubmit');
+        const nameInput = document.getElementById('commentName');
+        const contentInput = document.getElementById('commentContent');
+        submitBtn.addEventListener('click', function() {
+            const name = nameInput.value.trim() || '匿名用户';
+            const content = contentInput.value.trim();
+            if (!content) {
+                alert('请填写留言内容！');
+                return;
+            }
+            const now = new Date();
+            const dateStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            const avatarColor = avatarColors[Math.floor(Math.random() * avatarColors.length)];
+            const avatarLetter = name.charAt(0);
+            const commentItem = document.createElement('div');
+            commentItem.className = 'comment-item';
+            commentItem.style.animation = 'fadeInUp 0.3s ease both';
+            commentItem.innerHTML = `
+                <div class="comment-header">
+                    <div class="comment-avatar" style="background:${avatarColor};">${avatarLetter}</div>
+                    <div class="comment-author">${name}</div>
+                    <div class="comment-time">${dateStr}</div>
+                </div>
+                <div class="comment-tag-row"><span class="tag"><i class="fas fa-star"></i> 新留言</span></div>
+                <div class="comment-content">${content}</div>
+                <div class="comment-actions">
+                    <span class="comment-reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                    <div class="comment-likes">
+                        <span><i class="fas fa-heart"></i> 0</span>
+                        <span><i class="fas fa-comment"></i> 0</span>
+                    </div>
+                </div>
+            `;
+            // 插入到评论列表最上方
+            commentList.insertBefore(commentItem, commentList.firstChild);
+            // 清空输入
+            nameInput.value = '';
+            contentInput.value = '';
+            // 提示
+            const tip = document.createElement('div');
+            tip.style.cssText = 'text-align:center;padding:12px;background:#EFF6FF;border-radius:20px;margin-bottom:16px;color:var(--primary);font-size:14px;font-weight:500;';
+            tip.textContent = '✓ 留言发布成功！谢谢你的参与~';
+            commentList.insertBefore(tip, commentList.firstChild);
+            setTimeout(() => tip.remove(), 3000);
+        });
+    </script>
+</body>
+</html>
